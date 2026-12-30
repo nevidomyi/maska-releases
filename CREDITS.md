@@ -32,7 +32,9 @@ The living objects and their scenes were made for Maska with
 | [electron-updater](https://www.electron.build/) | updates | MIT |
 | [softcam](https://github.com/tshino/softcam) | the virtual camera on Windows | MIT |
 
-[VB-CABLE](https://vb-audio.com/Cable/) by VB-Audio and [v4l2loopback](https://github.com/v4l2loopback/v4l2loopback) are
-separate programs that you install yourself.
+The Windows installer includes **VB-CABLE** by VB-Audio, unchanged: [www.vb-cable.com](https://www.vb-cable.com). VB-CABLE is a
+donationware, all participations are welcome. © Vincent Burel.
+
+[v4l2loopback](https://github.com/v4l2loopback/v4l2loopback) on Linux is a separate program that you install yourself.
 
 If something of yours is credited wrongly, please [open an issue](https://github.com/nevidomyi/maska-releases/issues).
