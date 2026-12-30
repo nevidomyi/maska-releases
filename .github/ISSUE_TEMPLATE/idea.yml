@@ -1,0 +1,10 @@
+name: Idea
+description: Suggest a feature, avatar or effect (English or Ukrainian)
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and what for?
+    validations:
+      required: true
