@@ -6,7 +6,7 @@
 [Windows setup](#windows-10-and-11) · [Linux setup](#linux) · [Problems](#if-something-does-not-work) ·
 [Report a bug](https://github.com/nevidomyi/maska-releases/issues/new/choose)
 
-![The Maska window: a 3D avatar in a space station repeats the head and face of the person at the webcam](images/window.png)
+![The Maska window: a living watermelon on a beach wears the eyes and mouth of the person at the webcam](images/window.png)
 
 Maska takes your webcam and microphone and gives other programs two virtual devices. Discord, OBS, Zoom or a browser use
 them like ordinary ones:
@@ -28,8 +28,8 @@ them like ordinary ones:
 
 ![Twenty of the characters: ten avatars and ten living objects](images/characters.png)
 
-The app's interface is in **Ukrainian**. This page gives the names of buttons in English with the Ukrainian ones next to
-them.
+The interface is in **English and Ukrainian**. It follows the language of your system: Ukrainian if that is Ukrainian,
+English otherwise. To choose yourself: "Other" → "Language".
 
 ## Requirements
 
@@ -51,8 +51,8 @@ The Windows version is new: it passes automatic tests, but has not been tried wi
    once.
 3. Restart Discord or OBS and choose the camera **Maska Camera** and the microphone **CABLE Output**.
 
-If you said No, the same is in the app: "Camera" (Камера) → "Enable" (Увімкнути) and "Voice" (Голос) → "Install"
-(Встановити). If the microphone does not appear, restart the computer.
+If you said No, the same is in the app: "Camera" → "Enable" and "Voice" → "Install".
+If the microphone does not appear, restart the computer.
 
 The microphone is **VB-CABLE** by VB-Audio: [www.vb-cable.com](https://www.vb-cable.com). VB-CABLE is a donationware, all
 participations are welcome.
@@ -68,7 +68,7 @@ use it, and has its own entry in the same list.
 sudo apt install ./maska-desktop_<version>_amd64.deb
 ```
 
-Then start **Маска** from the applications menu.
+Then start **Maska** from the applications menu.
 
 **Any distribution (AppImage):**
 
@@ -98,24 +98,24 @@ To remove Maska: `sudo apt remove maska-desktop`, or delete the AppImage.
 ## First start
 
 The 3D avatars are downloaded from their original sources the first time the app starts, about 400 MB in the background.
-The one you pick is downloaded first. The tabs, from left to right:
+The one you pick is downloaded first. The menu on the left:
 
 | Tab | What is there |
 |---|---|
-| Mask (Маска) | avatars, living objects, your own masks ("+") |
-| Background (Тло) | pictures, GIFs and videos |
-| Camera (Камера) | what to show (the room, a blurred room, only your head, you cut out), the webcam, mirroring |
-| Motion (Рух) | tracking of the face, arms or whole body, how calm and heavy the motion is, hotkeys |
-| Voice (Голос) | presets, sliders, hearing yourself |
-| Other (Інше) | light or dark theme, updates, logs |
+| Mask | avatars, living objects, your own masks ("+") |
+| Background | pictures, GIFs and videos |
+| Camera | what to show (the room, a blurred room, only your head, you cut out), the webcam, mirroring |
+| Motion | tracking of the face, arms or whole body, how calm and heavy the motion is, hotkeys |
+| Voice | presets, sliders, hearing yourself |
+| Other | language, light or dark theme, updates, logs |
 
-![The Voice tab with an avatar in a cyberpunk city](images/voice.png)
+![The Voice tab with a living pizza](images/voice.png)
 
 ## Updates
 
-Maska checks this page after it starts and every 6 hours. When there is a new version, press "Update" (Оновити). On Windows
+Maska checks this page after it starts and every 6 hours. When there is a new version, press "Update". On Windows
 and with the AppImage nothing else is needed; the `.deb` asks for your password. The check can be switched off in
-"Other" (Інше). What changed is written in each [release](https://github.com/nevidomyi/maska-releases/releases).
+"Other". What changed is written in each [release](https://github.com/nevidomyi/maska-releases/releases).
 
 ## Privacy
 
@@ -127,16 +127,16 @@ accounts, ads or usage statistics.
 
 | Problem | What to do |
 |---|---|
-| Discord or OBS does not list Maska Camera | Restart that program completely. On Windows check that the camera is enabled in "Camera" (Камера); on Linux check that the module is loaded: `lsmod \| grep v4l2loopback` |
-| "The camera is busy" (Камеру зайняла інша програма) | Another program uses your real webcam. Choose Maska Camera in it |
+| Discord or OBS does not list Maska Camera | Restart that program completely. On Windows check that the camera is enabled in "Camera"; on Linux check that the module is loaded: `lsmod \| grep v4l2loopback` |
+| "The camera is busy" | Another program uses your real webcam. Choose Maska Camera in it |
 | The Windows "Camera" app does not show Maska Camera | It does not support this kind of virtual camera. Discord, OBS, Zoom and browsers do |
 | Others hear your ordinary voice | Choose Maska Microphone (Windows: CABLE Output) in the program you talk in |
 | Your own sound is gone after installing (Windows) | Windows may have switched to the new device. Settings → System → Sound: choose your speakers as the output |
 | The picture is slow | Update the graphics driver; close other programs that use the graphics card |
-| The background is not visible | The ordinary mode shows your room. In "Camera" (Камера) choose another mode |
+| The background is not visible | The ordinary mode shows your room. In "Camera" choose another mode |
 
-Otherwise [report it](https://github.com/nevidomyi/maska-releases/issues/new/choose). In the app press "Other" (Інше) →
-"Copy details" (Скопіювати подробиці) and paste the text there; look through it first, it can contain file paths with
+Otherwise [report it](https://github.com/nevidomyi/maska-releases/issues/new/choose). In the app press "Other" →
+"Copy details" and paste the text there; look through it first, it can contain file paths with
 your user name.
 
 ## About this repository
