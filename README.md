@@ -47,12 +47,18 @@ The Windows version is new: it passes automatic tests, but has not been tried wi
 1. Download `Maska-Setup-<version>.exe` from [Releases](https://github.com/nevidomyi/maska-releases/releases) and run it. It
    needs no administrator. The installer is not signed, so Windows may warn about an unknown publisher: choose
    "More info" → "Run anyway".
-2. **Camera**: in the app open "Camera" (Камера) and press "Enable" (Увімкнути). Windows asks for an administrator once.
-   Restart Discord or OBS and choose **Maska Camera**.
-3. **Voice**: install [VB-CABLE](https://vb-audio.com/Cable/) (donationware by VB-Audio) and restart the computer. In
-   Discord or OBS choose the microphone **CABLE Output**.
+2. The installer asks whether to set up the virtual camera and microphone. Press **Yes**; Windows asks for an administrator
+   once.
+3. Restart Discord or OBS and choose the camera **Maska Camera** and the microphone **CABLE Output**.
 
-To remove Maska, use Windows Settings → Apps. The virtual camera goes with it; VB-CABLE has its own uninstaller.
+If you said No, the same is in the app: "Camera" (Камера) → "Enable" (Увімкнути) and "Voice" (Голос) → "Install"
+(Встановити). If the microphone does not appear, restart the computer.
+
+The microphone is **VB-CABLE** by VB-Audio: [www.vb-cable.com](https://www.vb-cable.com). VB-CABLE is a donationware, all
+participations are welcome.
+
+To remove Maska, use Windows Settings → Apps. The virtual camera goes with it; VB-CABLE stays, because other programs may
+use it, and has its own entry in the same list.
 
 ## Linux
 
@@ -101,7 +107,7 @@ The one you pick is downloaded first. The tabs, from left to right:
 | Camera (Камера) | what to show (the room, a blurred room, only your head, you cut out), the webcam, mirroring |
 | Motion (Рух) | tracking of the face, arms or whole body, how calm and heavy the motion is, hotkeys |
 | Voice (Голос) | presets, sliders, hearing yourself |
-| Other (Інше) | updates, logs |
+| Other (Інше) | light or dark theme, updates, logs |
 
 ![The Voice tab with an avatar in a cyberpunk city](images/voice.png)
 
@@ -125,6 +131,7 @@ accounts, ads or usage statistics.
 | "The camera is busy" (Камеру зайняла інша програма) | Another program uses your real webcam. Choose Maska Camera in it |
 | The Windows "Camera" app does not show Maska Camera | It does not support this kind of virtual camera. Discord, OBS, Zoom and browsers do |
 | Others hear your ordinary voice | Choose Maska Microphone (Windows: CABLE Output) in the program you talk in |
+| Your own sound is gone after installing (Windows) | Windows may have switched to the new device. Settings → System → Sound: choose your speakers as the output |
 | The picture is slow | Update the graphics driver; close other programs that use the graphics card |
 | The background is not visible | The ordinary mode shows your room. In "Camera" (Камера) choose another mode |
 
